@@ -1,5 +1,7 @@
 <h1 align="center">Hi 👋, I'm Subhadip Ghosh</h1>
-<h3 align="center">Passionate about **IoT, Embedded Systems, and Hardware Programming** ⚡ Turning ideas into working prototypes with **Arduino, ESP32, Raspberry Pi** 🌍 Exploring the intersection of **electronics + software + AI**</h3>
+<h3 align="center">Passionate about **IoT, Embedded Systems, and Hardware Programming** 
+  ⚡ Turning ideas into working prototypes with **Arduino, ESP32, Raspberry Pi**
+  🌍 Exploring the intersection of **electronics + software + AI**</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=subhadip2005dip&label=Profile%20views&color=0e75b6&style=flat" alt="subhadip2005dip" /> </p>
 
